@@ -2,4 +2,4 @@
 ## File manager
 ### File management computation 
 #### implementation 
-    requirement gathering ---anaysis
+        requirement gathering --- analysis ---design
