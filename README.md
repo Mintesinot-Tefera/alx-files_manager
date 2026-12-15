@@ -5,5 +5,5 @@
         requirement gathering --- analysis ---design
 implementation -- maintenance -- debugging 
 code review
-        alx backend specialization 
-        alx frontend specialization 
+        ### alx backend specialization 
+        ### alx frontend specialization 
